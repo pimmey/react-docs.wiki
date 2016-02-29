@@ -1,6 +1,8 @@
 ## Node.js
 To start developing with this theme you're going to need to install Node.js - just [download the installer](https://nodejs.org/en/download/) and install it.
 
+***
+
 The theme was programmed using two wonderful technologies - [Sass](http://sass-lang.com/) for the styles and [Jade](http://jade-lang.com/) to generate HTML files. As well as [Gulp](http://gulpjs.com/) to help manage those technologies. Gulp is also used to help optimise your resources for the production purpose.
 
 ### Sass
