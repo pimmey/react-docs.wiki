@@ -11,7 +11,7 @@
 ├── libs/
 ├── mailer/
 │   ├── templates/
-│   src/
+├── src/
 │   ├── jade/
 │   ├── sass/
 │   |   ├── skins/
